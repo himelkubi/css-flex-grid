@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table | html</title>
+
+    <style>
+        table{
+            border-collapse: collapse;
+        }
+        td, th, caption{
+            border: 1px solid black;
+            padding: 5px 8px;
+        }
+        caption{
+            border-bottom: none;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+        th{
+            background-color: antiquewhite;
+        }
+        tfoot td{
+            text-align: right;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+     <main>
+        <h2>HTML Table</h2>
+
+        <table>
+            <caption>Fifa Player</caption>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Position</th>
+                    <th>Address</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Leonel Messi</td>
+                    <td>Striker</td>
+                    <td>messi@gmail.com</td>
+                </tr>
+                <tr>
+                    <td>Ronaldo</td>
+                    <td>Striker</td>
+                    <td>ronaldo@gmail.com</td>
+                </tr>
+                <tr>
+                    <td>Neymar Jr.</td>
+                    <td>Striker</td>
+                    <td>jr@gmail.com</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">By fifa fan</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <ul>
+            <li>table : table</li>
+            <li>table head: thead</li>
+            <li>table body: tbody</li>
+            <li>table row: tr</li>
+            <li>table data: td</li>
+            <li>table heading: th</li>
+            <li>table footer: tfoot</li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+     </main>
+</body>
+</html>

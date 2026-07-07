@@ -1,0 +1,35 @@
+
+
+.pic-container{
+    display: flex;
+    justify-content: center;
+    height: 400px;
+    align-items: center;
+}
+.picture{
+    font-size: 1.5rem;
+    border: 2px solid green;
+    height: 200px;
+    padding: 10px;
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.box{
+    border: 2px solid blue;
+    height: 100px;
+}
+
+.box-container{
+    display: flex;
+    width: 900px;
+    gap: 10px;
+}
+.boxes{
+    flex: 1;
+    border: 1px solid black;
+    padding: 10px;
+}

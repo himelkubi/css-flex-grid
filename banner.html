@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/banner.css">
+    <link rel="stylesheet" href="styles/nav.css">
+    <title>Hero banner</title>
+
+    <style>
+        body {
+            background-color: lightcyan;
+            border: 1px solid teal;
+            margin: 0 auto;
+            max-width: 1280px;
+        }
+
+        .login-form-container {
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            gap: 10px;
+            padding: 50px;
+        }
+        .login-form-container button{
+            background-color: rgb(198, 198, 241);
+            padding: 5px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            border-style: none;
+        }
+        .login-form-container button:hover{
+            background-color: rgb(161, 161, 245);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="banner.html">Banner</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="flex.html">Flex</a></li>
+            </ul>
+        </nav>
+        <section id="hero-container">
+            <div class="hero-content">
+                <h1>Hero Section</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam et consequatur, pariatur ipsa minus
+                    accusamus in, aperiam consectetur eius aliquam officiis molestiae id velit explicabo, sapiente
+                    praesentium eaque laudantium sequi!</p>
+                <button>Join Now</button>
+            </div>
+            <div class="hero-img-container">
+                <img src="images/camp.jpg" alt="camp image">
+            </div>
+
+        </section>
+    </header>
+    <main>
+
+        <form class="login-form-container">
+            <h3>Login Form</h3>
+            <div>
+                <label for="">Name:</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+            <div>
+                <label for="">Email:</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+            <div>
+                <label for="">Details:</label>
+                <textarea name="" id=""></textarea>
+            </div>
+            <div>
+                <button type="submit">SUBMIT</button>
+            </div>
+
+
+        </form>
+
+    </main>
+</body>
+
+</html>
